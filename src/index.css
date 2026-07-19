@@ -1,0 +1,208 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+:root {
+  color-scheme: dark;
+  font-family: 'Inter', 'Segoe UI', Roboto, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #f1f5f9;
+  background-color: #0f172a;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --genmart-gold: #d4af37;
+  --genmart-dark: #0f172a;
+  --genmart-light: #f1f5f9;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 92px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a 0%, #1a1f3a 100%);
+  color: #f1f5f9;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgba(212, 175, 55, 0.3);
+  color: #d4af37;
+}
+
+@keyframes softFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.soft-float {
+  animation: softFloat 6s ease-in-out infinite;
+}
+
+@keyframes genmart-shimmer {
+  0%, 100% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.genmart-shimmer {
+  background-image: linear-gradient(90deg, rgba(212, 175, 55, 0.1) 0%, rgba(212, 175, 55, 0.3) 50%, rgba(212, 175, 55, 0.1) 100%);
+  background-size: 1000px 100%;
+  animation: genmart-shimmer 3s infinite;
+}
+
+.genmart-grid {
+  background-image:
+    linear-gradient(0deg, transparent 24%, rgba(212, 175, 55, 0.05) 25%, rgba(212, 175, 55, 0.05) 26%, transparent 27%, transparent 74%, rgba(212, 175, 55, 0.05) 75%, rgba(212, 175, 55, 0.05) 76%, transparent 77%, transparent),
+    linear-gradient(90deg, transparent 24%, rgba(212, 175, 55, 0.05) 25%, rgba(212, 175, 55, 0.05) 26%, transparent 27%, transparent 74%, rgba(212, 175, 55, 0.05) 75%, rgba(212, 175, 55, 0.05) 76%, transparent 77%, transparent);
+  background-size: 60px 60px;
+}
+
+.genmart-particle {
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.6);
+}
+
+@keyframes gold-glow {
+  0%, 100% {
+    text-shadow: 0 0 10px rgba(212, 175, 55, 0.3), 0 0 20px rgba(212, 175, 55, 0.15);
+  }
+  50% {
+    text-shadow: 0 0 20px rgba(212, 175, 55, 0.6), 0 0 40px rgba(212, 175, 55, 0.3);
+  }
+}
+
+.gold-text-glow {
+  animation: gold-glow 3s ease-in-out infinite;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleUp {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes splashBounce {
+  0%, 80%, 100% {
+    transform: translateY(0);
+    opacity: 0.55;
+  }
+  40% {
+    transform: translateY(-8px);
+    opacity: 1;
+  }
+}
+
+.splash-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.splash-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 24px;
+  animation: fadeIn 0.7s ease-out both;
+}
+
+.splash-logo-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(70vw, 220px);
+  max-width: 220px;
+  margin-bottom: 18px;
+  animation: scaleUp 0.7s ease-out both;
+}
+
+.splash-logo {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  max-width: 220px;
+}
+
+.splash-title {
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  font-weight: 600;
+  font-size: clamp(1.2rem, 2vw, 1.6rem);
+  color: #6D4C41;
+  margin: 0 0 16px;
+  letter-spacing: 0.01em;
+  animation: fadeIn 0.7s ease-out 0.15s both;
+}
+
+.splash-loader {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  min-height: 24px;
+  animation: fadeIn 0.7s ease-out 0.28s both;
+}
+
+.splash-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #8D6E63, #A1887F);
+  animation: splashBounce 1.2s ease-in-out infinite;
+}
+
+.splash-dot-delay {
+  animation-delay: 0.15s;
+}
+
+.splash-dot-delay-2 {
+  animation-delay: 0.3s;
+}
+
+@media (max-width: 640px) {
+  .splash-logo-wrap {
+    width: min(78vw, 200px);
+  }
+
+  .splash-title {
+    font-size: 1.1rem;
+  }
+}

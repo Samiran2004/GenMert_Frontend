@@ -1,0 +1,26 @@
+<svg viewBox="0 0 200 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+  <!-- Gold Cart Icon -->
+  <g id="cart-icon" transform="translate(10, 10)">
+    <!-- Cart Arc -->
+    <path d="M 8 0 Q 20 0 28 8" stroke="#D4AF37" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- Cart Body -->
+    <path d="M 28 8 L 30 28 Q 30 32 26 32 L 8 32" stroke="#D4AF37" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Handle Left -->
+    <line x1="8" y1="10" x2="4" y2="20" stroke="#D4AF37" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Wheels -->
+    <circle cx="12" cy="32" r="2.5" fill="#D4AF37"/>
+    <circle cx="24" cy="32" r="2.5" fill="#D4AF37"/>
+    <!-- Motion Lines -->
+    <line x1="0" y1="18" x2="6" y2="18" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"/>
+    <line x1="0" y1="24" x2="5" y2="24" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  
+  <!-- "Gen" Text in White -->
+  <text x="55" y="38" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="white" letter-spacing="-1">Gen</text>
+  
+  <!-- "Mart" Text with Gold "M" -->
+  <text x="115" y="38" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#D4AF37" letter-spacing="-1">Mart</text>
+  
+  <!-- Tagline -->
+  <text x="30" y="55" font-family="Arial, sans-serif" font-size="8" fill="#D4AF37" letter-spacing="2" font-weight="500">SHOP SMART • INNOVATIVE • SAVE YOUR TIME</text>
+</svg>
